@@ -1,9 +1,7 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0033,50:3B1D8F,100:00C9FF&height=230&section=header&text=Gradient%20Descent%20/%20SGD%20%F0%9F%93%89&fontSize=46&fontColor=ffffff&animation=twinkling&desc=Advanced%20Algorithms%20%28CSE%20375%29%20%E2%80%94%20Overleaf%20poster&descSize=17&descAlignY=72" alt="Gradient Descent / SGD 📉"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3C72,50:2A5298,100:6DD5FA&height=170&section=header&text=Gradient%20Descent%20/%20SGD%20%F0%9F%93%89&fontSize=46&fontColor=ffffff&animation=twinkling&desc=Advanced%20Algorithms%20%28CSE%20375%29%20%E2%80%94%20Overleaf%20poster&descSize=17&descAlignY=72" alt="Gradient Descent / SGD 📉"/>
 </p>
 
-<p align="center">✨ ⭐ 🌌 ⭐ ✨ &nbsp;·&nbsp; <i>Thousands of stars, one universe of code</i> &nbsp;·&nbsp; ✨ ⭐ 🌌 ⭐ ✨</p>
-<p align="center">☀️ 🌍 🔴 Mars · 🪐 Saturn · 🌙 Moon · ☄️ Shooting Stars · 🔭 Telescope · 👨‍🚀 Astronaut · 🚀 Rocket · 🌌 Nebula ✨</p>
 
 
 <p align="center">
@@ -13,9 +11,9 @@
 </p>
 
 ## 🌍 Overview
-An **Overleaf poster** on **Gradient Descent / SGD**, prepared for a poster presentation in **Advanced Algorithms (CSE 375)**. Upload this folder as an Overleaf project to edit or present it. ✨
+An **Overleaf poster** on **Gradient Descent / SGD**, prepared for a poster presentation in **Advanced Algorithms (CSE 375)**. Upload this folder as an Overleaf project to edit or present it. 
 
-## ✨ About This Version
+##  About This Version
 - 📄 Page 1 title/subtitle lists the two authors: **Ruhid Ghosh (ID: 2023100000230)** and **Sadia Alam (ID: 2022200000179)**
 - 🔗 The Gradient Descent visualization links to the ML Hive playground: https://www.mlhive.com/playground/machine-learning/linear-regression
 - 📊 The *Graph Shows* section pairs the table image with the prediction graph
@@ -33,10 +31,9 @@ An **Overleaf poster** on **Gradient Descent / SGD**, prepared for a poster pres
 - **Ruhid Ghosh**
 - **Sadia Alam**
 
-<p align="center">✨ ⭐ 🌌 ⭐ ✨ ⭐ 🌌 ⭐ ✨ ⭐ 🌌 ⭐ ✨</p>
 
 <p align="center">
-  <b>🌠 Built under a sky full of stars by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
+  <b>Built by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
   Web Developer &amp; Digital Marketer · CSE, Southeast University · Dhaka, Bangladesh 🇧🇩<br/>
   <a href="https://rohitghoshrg.github.io/My-Portfolio/">🌐 Portfolio</a> ·
   <a href="https://www.linkedin.com/in/rohitghoshbd/">💼 LinkedIn</a> ·
@@ -44,5 +41,5 @@ An **Overleaf poster** on **Gradient Descent / SGD**, prepared for a poster pres
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:3B1D8F,100:0B0033&height=110&section=footer&animation=twinkling" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3C72,50:2A5298,100:6DD5FA&height=110&section=footer&animation=twinkling" alt="footer"/>
 </p>
